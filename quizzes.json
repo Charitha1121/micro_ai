@@ -1,0 +1,25 @@
+{
+  "chunk_1": {
+    "questions": [
+      {
+        "question": "What is AI?",
+        "options": ["Artificial Intelligence", "Apple Inc.", "Artificial Internet", "None"],
+        "answer": "Artificial Intelligence"
+      },
+      {
+        "question": "Who is Moumita Ghosh?",
+        "options": ["Author", "Scientist", "Actor", "Politician"],
+        "answer": "Author"
+      }
+    ]
+  },
+  "chunk_2": {
+    "questions": [
+      {
+        "question": "AI helps computers to mimic what?",
+        "options": ["Human behavior", "Animal behavior", "Plant growth", "Weather patterns"],
+        "answer": "Human behavior"
+      }
+    ]
+  }
+}
